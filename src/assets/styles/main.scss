@@ -1,0 +1,9 @@
+@use "./reset";
+
+body {
+  font-family: 'Roboto', 'Inter', sans-serif;
+  background-color: $bg-color;
+  -webkit-font-smoothing: antialiased;
+  font-weight: 400;
+  font-style: normal;
+}
